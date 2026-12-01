@@ -1,7 +1,16 @@
 baseurl: "https://antihashed.xyz/"
 title: "Antihashed Podcast"
 theme: "zen"
-languageCode: "en-GB"       # Set your language code (only needed for none multilingual sites).
+locale: "en-GB"       # Set your language code (only needed for none multilingual sites).
+
+menu:
+  main:
+    - name: Home
+      pageRef: /
+      weight: 10
+    - name: Podcasts
+      pageRef: /podcast
+      weight: 20
 
 params:
   cookieConsent: false       # Show cookie consent form, default false.
@@ -29,5 +38,5 @@ params:
       name: "Constant and Fiatjaf"               # Feed owner name (iTunes).
       email: "email@antihashed.xyz"               # Feed owner e-mail (iTunes).
     type: episodic   # Podcast type, defaults to episodic (iTunes).
-    cdn:  "https://antihashed.us-east-1.linodeobjects.com"                  # CDN url, no slash on end (https://cdn.example.org).
+    cdn:  "https://audio.antihashed.xyz"                  # CDN url, no slash on end (https://cdn.example.org).
     local: false            # Are the audio files local (true) or remote (false), default to true.
